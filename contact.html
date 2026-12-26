@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>聯絡｜幽羅契約</title>
+  <meta name="description" content="登記《幽羅契約》試玩候補，告訴我們你偏好的職業與遊玩方式。">
+  <meta property="og:title" content="聯絡｜幽羅契約">
+  <meta property="og:description" content="登記《幽羅契約》試玩候補，告訴我們你偏好的職業與遊玩方式。">
+  <meta property="og:image" content="img/og-cover.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="主要導覽">
+      <a href="index.html" class="brand-logo"><span class="brand-mark" aria-hidden="true"></span>幽羅契約</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">首頁</a></li>
+        <li><a href="story.html" class="nav-link">世界觀</a></li>
+        <li><a href="gameplay.html" class="nav-link">玩法</a></li>
+        <li><a href="contact.html" class="nav-link active" aria-current="page">聯絡</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-banner page-banner-plain">
+      <div class="container">
+        <p class="pixel-tag">CONTACT</p>
+        <h1>登記試玩候補</h1>
+        <p class="hero-sub">留下你的暱稱與偏好，找到合適的夥伴時我們會通知你。</p>
+      </div>
+    </section>
+
+    <section class="section" id="signup">
+      <div class="container narrow">
+        <h2 class="section-title">試玩候補表單</h2>
+        <p class="section-lead">此表單為課程示範，資料不會被送出或儲存。</p>
+        <form class="card form-card" id="signupForm" novalidate>
+          <div class="form-row">
+            <label for="nickname">暱稱 <span class="req">*</span></label>
+            <input type="text" id="nickname" name="nickname" placeholder="例如：夜行的契刀" autocomplete="nickname">
+            <p class="field-error" id="nickname-error" role="alert"></p>
+          </div>
+          <div class="form-row">
+            <label for="email">Email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+            <p class="field-error" id="email-error" role="alert"></p>
+          </div>
+          <div class="form-row">
+            <label for="class">偏好職業 <span class="req">*</span></label>
+            <select id="class" name="class">
+              <option value="">請選擇職業</option>
+              <option>劍士</option>
+              <option>法師</option>
+              <option>弓手</option>
+              <option>重甲</option>
+              <option>召喚系</option>
+            </select>
+            <p class="field-error" id="class-error" role="alert"></p>
+          </div>
+          <fieldset class="form-row">
+            <legend>慣用遊玩模式</legend>
+            <label class="inline"><input type="radio" name="mode" value="single" checked> 單機</label>
+            <label class="inline"><input type="radio" name="mode" value="coop"> 聯機</label>
+          </fieldset>
+          <div class="form-row">
+            <label for="message">想對開發者說的話（選填）</label>
+            <textarea id="message" name="message" rows="4" placeholder="例如：希望出現更多東南亞鬼怪"></textarea>
+          </div>
+          <div class="form-row">
+            <label class="inline"><input type="checkbox" id="consent" name="consent"> 我了解此為示範表單，資料不會被儲存。 <span class="req">*</span></label>
+            <p class="field-error" id="consent-error" role="alert"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">送出候補登記</button>
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>✓ 已收到候補登記（示範）。感謝你的興趣，之後有消息會通知你！</div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="developer">
+      <div class="container split">
+        <div>
+          <h2 class="section-title">開發者資訊</h2>
+          <dl class="spec-list">
+            <div><dt>作者</dt><dd>William</dd></div>
+            <div><dt>性質</dt><dd>世新大學網頁設計課程作品，遊戲為個人企劃</dd></div>
+            <div><dt>示範信箱</dt><dd>o.studio0427@example.com</dd></div>
+          </dl>
+        </div>
+        <figure class="figure-frame">
+          <img src="img/banner-mansion.webp" alt="夜晚叢林中亮著窗燈的守契家老宅" width="840" height="360" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="feedback">
+      <div class="container narrow">
+        <h2 class="section-title">回饋與討論</h2>
+        <p>歡迎分享你對職業設計、鬼怪造型或關卡玩法的想法。這個網站不提供任何真實社群帳號，信箱為示範用途。</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">幽羅契約 <span class="pixel-tag">YOULUO CONTRACT</span></p>
+        <p class="muted">本網站為世新大學網頁設計課程作品，遊戲內容為個人企劃設定，尚未發行。</p>
+      </div>
+      <div>
+        <p class="footer-title">網站導覽</p>
+        <ul class="footer-links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="story.html">世界觀</a></li>
+          <li><a href="gameplay.html">玩法</a></li>
+          <li><a href="contact.html">聯絡</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">作者</p>
+        <p class="muted">William</p>
+        <p><a href="https://chenducky.github.io/">回到我的履歷網站 →</a></p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 William・世新大學網頁設計課程作品。東南亞鬼怪題材改編自民間傳說，非歷史或宗教教義紀錄。</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

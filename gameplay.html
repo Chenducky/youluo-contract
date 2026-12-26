@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>玩法｜幽羅契約</title>
+  <meta name="description" content="認識《幽羅契約》的核心玩法循環、五大職業、聯機模式與血脈養成系統。">
+  <meta property="og:title" content="玩法｜幽羅契約">
+  <meta property="og:description" content="認識《幽羅契約》的核心玩法循環、五大職業、聯機模式與血脈養成系統。">
+  <meta property="og:image" content="img/og-cover.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="主要導覽">
+      <a href="index.html" class="brand-logo"><span class="brand-mark" aria-hidden="true"></span>幽羅契約</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">首頁</a></li>
+        <li><a href="story.html" class="nav-link">世界觀</a></li>
+        <li><a href="gameplay.html" class="nav-link active" aria-current="page">玩法</a></li>
+        <li><a href="contact.html" class="nav-link">聯絡</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-banner page-banner-plain">
+      <div class="container">
+        <p class="pixel-tag">GAMEPLAY</p>
+        <h1>死亡，讓你更強</h1>
+        <p class="hero-sub">一局一局地打，一次一次地死，血脈會記得你走過的路。</p>
+      </div>
+    </section>
+
+    <section class="section" id="loop">
+      <div class="container">
+        <h2 class="section-title">核心玩法循環</h2>
+        <ol class="card-grid grid-4 steps">
+          <li class="card step-card"><p class="pixel-num">01</p><h3>進入關卡</h3><p>每局隨機生成房間與路線，選擇通往下一區的門。</p></li>
+          <li class="card step-card"><p class="pixel-num">02</p><h3>擊敗鬼怪</h3><p>用職業技能與隊友配合，清掉房間裡的鬼怪。</p></li>
+          <li class="card step-card"><p class="pixel-num">03</p><h3>獲得祝福</h3><p>擊敗敵人後挑選祝福與道具，讓本局的角色成型。</p></li>
+          <li class="card step-card"><p class="pixel-num">04</p><h3>死亡輪迴</h3><p>倒下後借屍還魂，帶著血契點數回到起點再戰。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="classes">
+      <div class="container">
+        <h2 class="section-title">五大職業</h2>
+        <p class="section-lead">以下職業與技能為企劃設定，數值與細節仍會調整。點選按鈕可依隊伍定位篩選。</p>
+        <div class="filter-bar" role="group" aria-label="職業定位篩選">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">全部職業</button>
+          <button class="filter-btn" type="button" data-filter="前排" aria-pressed="false">前排</button>
+          <button class="filter-btn" type="button" data-filter="輸出" aria-pressed="false">輸出</button>
+          <button class="filter-btn" type="button" data-filter="輔助" aria-pressed="false">輔助</button>
+        </div>
+        <div class="card-grid grid-3" id="classGrid">
+          <article class="card class-card" data-role="前排">
+            <img src="img/class-swordsman.webp" alt="劍士職業圖示：一把發亮的契刀" width="384" height="384" loading="lazy">
+            <div class="card-body">
+              <h3>劍士</h3>
+              <p class="badge">前排</p>
+              <p><strong>武器：</strong>祖傳契刀</p>
+              <p><strong>代表技能「斷魂斬」：</strong>揮出弧形刀氣，連續命中同一目標三次後附加流血。</p>
+              <p><strong>隊伍角色：</strong>近戰均衡型，負責開場壓制與撿漏。</p>
+            </div>
+          </article>
+          <article class="card class-card" data-role="輸出">
+            <img src="img/class-mage.webp" alt="法師職業圖示：頂端發著綠色鬼火的降頭咒杖" width="384" height="384" loading="lazy">
+            <div class="card-body">
+              <h3>法師</h3>
+              <p class="badge">輸出</p>
+              <p><strong>武器：</strong>降頭咒杖</p>
+              <p><strong>代表技能「鬼火連環」：</strong>召喚數團追蹤鬼火，自動攻擊範圍內的敵人。</p>
+              <p><strong>隊伍角色：</strong>遠程範圍輸出，需要前排保護。</p>
+            </div>
+          </article>
+          <article class="card class-card" data-role="輸出">
+            <img src="img/class-archer.webp" alt="弓手職業圖示：拉滿的骨弓與箭" width="384" height="384" loading="lazy">
+            <div class="card-body">
+              <h3>弓手</h3>
+              <p class="badge">輸出</p>
+              <p><strong>武器：</strong>骨弓</p>
+              <p><strong>代表技能「引魂箭」：</strong>標記一名敵人，隊友攻擊該目標時造成額外傷害。</p>
+              <p><strong>隊伍角色：</strong>遠程單體輸出，擅長處理飛行怪。</p>
+            </div>
+          </article>
+          <article class="card class-card" data-role="前排">
+            <img src="img/class-heavy.webp" alt="重甲職業圖示：帶紅色十字紋的銅鎖重盾" width="384" height="384" loading="lazy">
+            <div class="card-body">
+              <h3>重甲</h3>
+              <p class="badge">前排</p>
+              <p><strong>武器：</strong>銅鎖重盾</p>
+              <p><strong>代表技能「守契結界」：</strong>展開結界，替範圍內隊友承受一部分傷害。</p>
+              <p><strong>隊伍角色：</strong>主要坦克，吸引仇恨並保護隊友。</p>
+            </div>
+          </article>
+          <article class="card class-card" data-role="輔助">
+            <img src="img/class-summoner.webp" alt="召喚系職業圖示：被綠色符圈環繞的骷髏頭" width="384" height="384" loading="lazy">
+            <div class="card-body">
+              <h3>召喚系</h3>
+              <p class="badge">輔助</p>
+              <p><strong>武器：</strong>契約鈴</p>
+              <p><strong>代表技能「喚靈」：</strong>召喚小鬼靈協助戰鬥，並為受傷的隊友回復少量生命。</p>
+              <p><strong>隊伍角色：</strong>輔助與戰場控制，讓隊伍持續作戰。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="multiplayer">
+      <div class="container split">
+        <div>
+          <h2 class="section-title">單機與聯機</h2>
+          <p>遊戲支援單機與最多 4 人聯機，並以聯機為設計核心。</p>
+          <ul class="check-list">
+            <li><strong>單機：</strong>自帶「喚靈」小鬼靈補足人數，節奏較緩，適合熟悉系統。</li>
+            <li><strong>聯機：</strong>敵人血量與數量隨人數調整，職業互補才能打出最高效率。</li>
+            <li><strong>分工建議：</strong>1 名前排、1 到 2 名輸出、1 名輔助，是最穩定的起手組合。</li>
+          </ul>
+        </div>
+        <div class="card info-card">
+          <h3>推薦隊伍範例</h3>
+          <p><span class="badge">前排</span> 重甲　<span class="badge">輸出</span> 法師、弓手　<span class="badge">輔助</span> 召喚系</p>
+          <p class="muted">重甲開結界撐住場面，弓手標記目標，法師以鬼火清場，召喚系持續補血。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="bloodline">
+      <div class="container narrow">
+        <h2 class="section-title">血脈養成系統</h2>
+        <p>每次死亡都會結算「血契點數」，依擊敗的鬼怪、通過的區域與隊友協作表現給予。點數可用來在家族祭壇解鎖永久強化，例如提高初始生命、增加祝福選項、解鎖新的起手道具。</p>
+        <p>強化會保留到下一輪，所以死亡不是懲罰，而是下一次突破的墊腳石。</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <h2 class="section-title">常見問題</h2>
+        <p class="section-lead">以下答案皆為企劃設定，標示「規劃中」的項目尚未確定。</p>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">可以單人遊玩嗎？<span class="faq-icon" aria-hidden="true">＋</span></button>
+            <div class="faq-answer"><p>可以。單機模式會自動配置小鬼靈協助戰鬥，也能完整體驗劇情與養成。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">聯機最多幾人？<span class="faq-icon" aria-hidden="true">＋</span></button>
+            <div class="faq-answer"><p>規劃最多 4 人同隊，敵人強度會依人數調整。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">死亡後會失去什麼？<span class="faq-icon" aria-hidden="true">＋</span></button>
+            <div class="faq-answer"><p>本局取得的祝福與道具會消失，但血契點數與已解鎖的永久強化會保留。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">目前有哪些平台計畫？<span class="faq-icon" aria-hidden="true">＋</span></button>
+            <div class="faq-answer"><p>規劃中，尚未公布。本作目前為學生個人企劃，沒有發行時程。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">幽羅契約 <span class="pixel-tag">YOULUO CONTRACT</span></p>
+        <p class="muted">本網站為世新大學網頁設計課程作品，遊戲內容為個人企劃設定，尚未發行。</p>
+      </div>
+      <div>
+        <p class="footer-title">網站導覽</p>
+        <ul class="footer-links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="story.html">世界觀</a></li>
+          <li><a href="gameplay.html">玩法</a></li>
+          <li><a href="contact.html">聯絡</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">作者</p>
+        <p class="muted">William</p>
+        <p><a href="https://chenducky.github.io/">回到我的履歷網站 →</a></p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 William・世新大學網頁設計課程作品。東南亞鬼怪題材改編自民間傳說，非歷史或宗教教義紀錄。</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
